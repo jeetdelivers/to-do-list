@@ -1,0 +1,3 @@
+buy smth | true
+buy smth else | false
+buy smth else as well | false
